@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>29-05-2026</title>
+
+<style>
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    margin:0;
+    min-height:200vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    background:black;
+    overflow-x:hidden;
+    font-family:Arial;
+    color:white;
+}
+
+.stars{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:url('https://i.imgur.com/YKY28eT.png');
+    animation:move 60s linear infinite;
+    opacity:0.5;
+    z-index:-1;
+}
+
+@keyframes move{
+    from{background-position:0 0;}
+    to{background-position:1000px 1000px;}
+}
+
+.card{
+    margin-top:120px;
+    text-align:center;
+    background:rgba(255,255,255,0.08);
+    padding:40px;
+    border-radius:25px;
+    backdrop-filter:blur(10px);
+    box-shadow:0 0 30px rgba(255,255,255,0.2);
+    animation:float 3s ease-in-out infinite;
+    width:80%;
+    max-width:700px;
+}
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-10px);
+    }
+}
+
+h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+p{
+    font-size:1.1rem;
+    line-height:1.9;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:20px;
+    background:white;
+    color:black;
+    font-size:1rem;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+#hiddenMessage,
+#paragraph,
+#finalMessage{
+    margin-top:20px;
+    display:none;
+    animation:fade 1s;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(10px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.finalText{
+    margin-top:30px;
+    font-size:1.6rem;
+    font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="card">
+
+    <h1>29-05-2026</h1>
+
+    <p>
+        chaar months of you, us,<br>
+        and somehow i still get ragebaited.
+    </p>
+
+    <button onclick="firstClick()">
+        click here bhondu
+    </button>
+
+    <div id="hiddenMessage">
+
+        <p>
+            i love you so much.<br>
+            thank you for staying.
+        </p>
+
+        <button onclick="paragraphClicks()" id="paragraphBtn">
+            click wapis
+        </button>
+
+    </div>
+
+    <div id="paragraph">
+
+        <p>
+
+            4 months, saurabh. F O U R FKN MONTHS OMGG LESSGO.
+
+            <br><br>
+
+            crazy how that sounds so little when i say it out loud, but somehow these 4 months held entire lifetimes inside them LITERALLY. so many feelings, random-ness, stupid fights, reassurance, overthinking sessions, late-night talks, mood swings, comfort, memories andd all of it somehow became <i>us.</i>
+
+            <br><br>
+
+            and through all of that, you became my safe place, my home so naturally that i don’t even think you realize it.
+
+            <br><br>
+
+            the smallest things remind me of you now. songs, random timings jaise toto, egg(yolk), even silence sometimes. everything somehow circles back to you in the softest way possible. AAAAAA MWAH.
+
+            <br><br>
+
+            i know we’re not perfect. we misunderstand things, get dramatic, get annoyed, go quiet, overthink too muchhhh parrrrr even then, at the end of the day, it’s still you i want. still you i choose. every single time. AND I WILL EVERY FKN TIME.
+
+            <br><br>
+
+            thank you for being patient with me when my mind gets loud. thank you for listening to my unnecessary rants and my nonsense and still staying. thank you for existing in the way you do.
+
+            <br><br>
+
+            my favorite thing about us IS THAAAT nothings forced. nothings fake. just two dobis somehow finding comfort in each other again and again.
+
+            <br><br>
+
+            i don’t know what the future looks like yet, but i do know that right now, in this moment, i’m genuinely happy you’re here.
+
+            <br><br>
+
+            happy 4 months, saurabh ❤️
+
+            <br><br>
+
+            — yourrrrr dobi.
+
+        </p>
+
+        <button onclick="finalClicks()" id="finalBtn">
+            one thing more tho
+        </button>
+
+    </div>
+
+    <div id="finalMessage">
+
+        <p class="finalText">
+            im sooo proud of you sattu.<br>
+            my man of the match. ❤️
+        </p>
+
+    </div>
+
+</div>
+
+<script>
+
+function firstClick(){
+    document.getElementById("hiddenMessage").style.display = "block";
+}
+
+let paragraphCount = 0;
+
+function paragraphClicks(){
+
+    paragraphCount++;
+
+    if(paragraphCount == 1){
+        document.getElementById("paragraphBtn").innerText = "clickkkkkkk hehe";
+    }
+
+    else if(paragraphCount == 2){
+        document.getElementById("paragraphBtn").innerText = "ek baar aur yar";
+    }
+
+    else{
+        document.getElementById("paragraph").style.display = "block";
+        document.getElementById("paragraphBtn").style.display = "none";
+    }
+}
+
+let finalCount = 0;
+
+function finalClicks(){
+
+    finalCount++;
+
+    if(finalCount == 1){
+        document.getElementById("finalBtn").innerText = "umm.. click janu";
+    }
+
+    else if(finalCount == 2){
+        document.getElementById("finalBtn").innerText = "arey?? wapis";
+    }
+
+    else if(finalCount == 3){
+        document.getElementById("finalBtn").innerText = "ek last baar hehe";
+    }
+
+    else if(finalCount == 4){
+        document.getElementById("finalBtn").innerText = "LAST PAKKKKKAAA";
+    }
+
+    else{
+        document.getElementById("finalMessage").style.display = "block";
+        document.getElementById("finalBtn").style.display = "none";
+    }
+}
+
+</script>
+
+</body>
+</html>
